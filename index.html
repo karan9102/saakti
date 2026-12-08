@@ -1473,23 +1473,23 @@
         // Sticky Footer Countdown Timer
         (function () {
             let totalSeconds = 15 * 60;
-            const timerEl = document.getElementById('stickyTimer');
+             timerEl = document.getElementById('stickyTimer');
             if (!timerEl) return;
 
             setInterval(() => {
                 if (totalSeconds <= 0) {
                     totalSeconds = 15 * 60;
                 }
-                const m = Math.floor(totalSeconds / 60);
-                const s = totalSeconds % 60;
+                 m = Math.floor(totalSeconds / 60);
+                 s = totalSeconds % 60;
                 timerEl.textContent = `${String(m).padStart(2, '0')} : ${String(s).padStart(2, '0')}`;
                 totalSeconds--;
             }, 1000);
         })();
 
         // Google Apps Script Web App URL for Sheet:
-        // https://docs.google.com/spreadsheets/d/13Fj_qsNCLrAw50E75ZVBhA8Y6ciSFROHMIr8cK4z53w/edit
-        const GOOGLE_SHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbygI3AGN9DN0dX90_WnzS89cq-xjSldfdSHpa6UBXjYBGryYLvdrvltcEqNHAnQFivQ/exec";
+        // https://docs.google.com/spreadsheets/d/1YT1x3m86lCVzQB5Sz62rbT3wVjhDqtWZ8oVFT-d4W7o/edit?usp=sharing
+        const GOOGLE_SHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzEXTHWwx04ZmhcsTtq7nx3Tc-JgqYsPpidPjmQCM3cOBSY4ou8PI1Kjh7mf8f7N1Si/exec";
 
         // 24-Hour Mobile Number Lock Duration (24 hours in milliseconds)
         const SUBMIT_LOCK_DURATION = 24 * 60 * 60 * 1000;
